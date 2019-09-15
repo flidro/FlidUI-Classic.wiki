@@ -1,4 +1,5 @@
 Welcome to the FlidUI-Classic wiki!
+Link to the Addon Settings: [https://github.com/flidro/FlidUI-Classic/wiki/Addon-Settings](https://github.com/flidro/FlidUI-Classic/wiki/Addon-Settings)
 
 ### Addons Used:
 * [Advanced Interface Options](https://www.curseforge.com/wow/addons/advancedinterfaceoptions) - More interface options
