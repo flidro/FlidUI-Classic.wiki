@@ -3,7 +3,7 @@ Welcome to the FlidUI-Classic wiki!
 ### Addons Used:
 * [Advanced Interface Options](https://www.curseforge.com/wow/addons/advancedinterfaceoptions) - More interface options
 * [AtlasLoot Classic](https://www.curseforge.com/wow/addons/atlaslootclassic) - See what drops in dungeons
-* Auctionator - Make the Auction House less of a chore
+* [Auctionator (quickfix)](https://willitclassic.com/view/k2F7ZxL2r7QiUjw8UuA3) - Make the Auction House less of a chore
 * [Better Vendor Price](https://www.curseforge.com/wow/addons/better-vendor-price) - QOL - See what items vendor for
 * ColorTools - Allows for picking colors using HEX-codes
 * [Coordinates](https://www.curseforge.com/wow/addons/coordinates) - Coordinates on the map/ Minimap
