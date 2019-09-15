@@ -5,10 +5,10 @@ Welcome to the FlidUI-Classic wiki!
 * [AtlasLoot Classic](https://www.curseforge.com/wow/addons/atlaslootclassic) - See what drops in dungeons
 * [Auctionator (quickfix)](https://willitclassic.com/view/k2F7ZxL2r7QiUjw8UuA3) - Make the Auction House less of a chore
 * [Better Vendor Price](https://www.curseforge.com/wow/addons/better-vendor-price) - QOL - See what items vendor for
-* ColorTools - Allows for picking colors using HEX-codes
+* [ColorTools](https://github.com/flidro/FlidUI-Classic/blob/master/ColorTools.zip) - Allows for picking colors using HEX-codes - [credit](https://www.wowinterface.com/downloads/info14345-ColorTools.html)
 * [Coordinates](https://www.curseforge.com/wow/addons/coordinates) - Coordinates on the map/ Minimap
 * [Details!](https://www.curseforge.com/wow/addons/details) - Meters for threat, damage, healing, etc
-* DingPics - Automatically take a screenshot when you level up. Edited to include /played in the screenshot [credit](https://old.reddit.com/r/classicwow/comments/cvfc76/i_made_a_really_simple_addon_that_automatically/ey479fe/)
+* [DingPics](https://github.com/flidro/FlidUI-Classic/blob/master/DingPics.zip) - Automatically take a screenshot when you level up. Edited to include /played in the screenshot - [credit for addon](https://github.com/fouronnes/DingPics) [credit for edit](https://old.reddit.com/r/classicwow/comments/cvfc76/i_made_a_really_simple_addon_that_automatically/ey479fe/)
 * [Dominos](https://www.curseforge.com/wow/addons/dominos) - Action bars
 * [Leatrix Plus](https://www.curseforge.com/wow/addons/leatrix-plus-classic) - Some QOL changes. Handles a few things like auto quest turn-in, vendor greys, repairs, etc
 * [Masque](https://www.curseforge.com/wow/addons/masque) - Make buttons pretty
@@ -20,10 +20,10 @@ Welcome to the FlidUI-Classic wiki!
 * [Questie](https://www.curseforge.com/wow/addons/questie) - Questing made easier. Shows where quests/ turn-ins are. Adds information to the tooltip if a mob drops quest items.
 * [Raven](https://www.curseforge.com/wow/addons/raven) - Buffs/ Debuffs addon
 * [Shadowed Unit Frames](https://www.curseforge.com/wow/addons/shadowed-unit-frames) - Unit Frame addon
-* SharedMedia - Repository of textures/ fonts/ etc used. Might be updated over time
+* [SharedMedia](https://github.com/flidro/FlidUI-Classic/blob/master/SharedMedia.zip) - Repository of textures/ fonts/ etc used. Might be updated over time
 * [Speedy AutoLoot](https://www.curseforge.com/wow/addons/speedyautoloot) - Speeds up auto-looting. Leatrix Plus has an option but I haven't tested it. Might remove later.
 * [ThreatPlates](https://www.curseforge.com/wow/addons/threat-plates-classic) - Better nameplates. Lots of customization options
-* TipTop - Better tooltips in game
+* [TipTop](https://www.wowinterface.com/downloads/info24974-TipTopClassic.html) - Better tooltips in game
 * [tullaRange](https://www.curseforge.com/wow/addons/tullarange) - Change the color of icons if out of range or out of resources.
 * [WeakAuras 2](https://www.curseforge.com/wow/addons/weakauras-2) - WeakAuras. Great for a large number of things.
 * [WeaponSwingTimer](https://www.curseforge.com/wow/addons/weaponswingtimer) - Swing Timer for you and your target.
