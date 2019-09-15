@@ -1,4 +1,5 @@
 Welcome to the FlidUI-Classic wiki!
+
 Link to the Addon Settings: [https://github.com/flidro/FlidUI-Classic/wiki/Addon-Settings](https://github.com/flidro/FlidUI-Classic/wiki/Addon-Settings)
 
 ### Addons Used:
