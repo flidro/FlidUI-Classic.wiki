@@ -2,6 +2,8 @@ Welcome to the FlidUI-Classic wiki!
 
 Link to the Addon Settings: [https://github.com/flidro/FlidUI-Classic/wiki/Addon-Settings](https://github.com/flidro/FlidUI-Classic/wiki/Addon-Settings)
 
+TODO: Screenshots
+
 ### Addons Used:
 * [Advanced Interface Options](https://www.curseforge.com/wow/addons/advancedinterfaceoptions) - More interface options
 * [AtlasLoot Classic](https://www.curseforge.com/wow/addons/atlaslootclassic) - See what drops in dungeons
