@@ -1,7 +1,7 @@
 Welcome to the FlidUI-Classic wiki!
 
 Link to the Addon Settings: [https://github.com/flidro/FlidUI-Classic/wiki/Addon-Settings](https://github.com/flidro/FlidUI-Classic/wiki/Addon-Settings)
-
+CleanIcons - Mechagnome Edition (Classic): https://github.com/flidro/Clean-Icons---Mechagnome-Edition-Classic-WoW-Fan-Edit
 TODO: Screenshots
 
 ### Addons Used:
