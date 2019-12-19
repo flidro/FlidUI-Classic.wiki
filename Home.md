@@ -2,6 +2,7 @@ Welcome to the FlidUI-Classic wiki!
 
 Download: https://drive.google.com/open?id=1zFFT0kJrAxpzya-ofSvu4qzPcAgQj6xe
 * Make a copy of your Interface and WTF folders. Download and place folders in your Classic WoW folder. Inside the WTF folder, rename the ACCOUNTNAME folder to match your old folder. Do the same with ServerName and CharName folders. Log in and fix the settings.
+
 Link to only Addon Settings: [https://github.com/flidro/FlidUI-Classic/wiki/Addon-Settings](https://github.com/flidro/FlidUI-Classic/wiki/Addon-Settings)
 CleanIcons - Mechagnome Edition (Classic): https://github.com/flidro/Clean-Icons---Mechagnome-Edition-Classic-WoW-Fan-Edit
 TODO: Screenshots
